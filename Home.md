@@ -10,4 +10,4 @@
 
 Welcome to the technical-writing- wiki!
 
-[soadmohamed@gmail.com](mailto:soad@gmail.com)
+[soadmohamed79@gmail.com](mailto:soadmohamed79@gmail.com)
